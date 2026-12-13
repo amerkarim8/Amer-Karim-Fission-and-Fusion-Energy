@@ -1,0 +1,8 @@
+{
+"name": "amer-karim-fission-and-fusion-energy",
+"private": true,
+"scripts": {
+"test": "node --test"
+},
+"license": "MIT"
+}
